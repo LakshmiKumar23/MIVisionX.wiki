@@ -23,7 +23,13 @@ Line 17: cd /root/MIVisionX/rali/rali_pybind/example/tf_petsTrainingExample/tfr
 DATASET_DOWNLOAD_AND_PREPROCESS = False
 ```
 
-* Step 4: Run the training script
+* Step 4: Export libraries
+```
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/opt/rocm/mivisionx/lib/
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/opt/rocm/rpp/lib/
+```
+
+* Step 5: Run the training script
 ```
 python3.6 train_withRALI_withTFRecordReader.py
 ```

@@ -1,7 +1,7 @@
 To run the training example, pull an already existing docker.
 
 ```
-sudo pull lakshmikumar/rocm3.7_pytorch_mivisionx:v0.3
+sudo docker pull lakshmikumar/rocm3.7_pytorch_mivisionx:v0.3
 ```
 
 The docker contains all the pre-requisites. MIVisionX is built and installed.

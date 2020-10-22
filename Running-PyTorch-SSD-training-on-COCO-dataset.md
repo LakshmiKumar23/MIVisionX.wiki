@@ -1,7 +1,8 @@
-To run the training example, pull an already existing docker.
+To run the training example, pull an already existing docker and run it
 
 ```
 sudo docker pull lakshmikumar/rocm3.7_pytorch_mivisionx:v0.3
+sudo docker run -v /home/master/:/root/dockerx -it --network=host --device=/dev/kfd --device=/dev/dri --ipc=host --shm-size 126G --group-add video --cap-add=SYS_PTRACE --security-opt seccomp=unconfined lakshmikumar/rocm3.7_pytorch_mivisionx:v0.3
 ```
 
 The docker contains all the pre-requisites. MIVisionX is built and installed.

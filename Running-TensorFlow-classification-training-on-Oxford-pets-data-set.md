@@ -1,14 +1,14 @@
 To run the training example,  either create your own docker as mentioned in [Create-a-docker-for-TensorFlow-training](https://github.com/LakshmiKumar23/MIVisionX/wiki/Create-a-docker-for-TensorFlow-training) or pull an already existing docker.
 
 ```
-sudo pull lakshmikumar/rocm3.7_tf1.15_mivisionx:v0.3
+sudo docker pull lakshmikumar/rocm3.7_tf1.15_mivisionx:v0.3
 ```
 
 The docker contains all the pre-requisites. MIVisionX is built and installed.
 
 * Step 1: Go into the rali_pybind/example folder.
 ```
-cd MIVisionX/rali/rlai_pybind/example/tf_petsTrainingExample
+cd MIVisionX/rali/rali_pybind/example/tf_petsTrainingExample
 ```
 
 * Step 2: Modify the shell script in the folder to give the appropriate path for the data set. Replace lines 16-17 with these:
